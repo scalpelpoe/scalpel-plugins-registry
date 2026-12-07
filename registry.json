@@ -239,6 +239,26 @@
         "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/badges.v8.png",
         "https://raw.githubusercontent.com/portlek/scalpel-incursion/master/docs/settings.v1.png"
       ]
+    },
+    {
+      "id": "scalpel-stash-ninja",
+      "name": "Stash Ninja",
+      "author": "portlek",
+      "description": "poe.ninja prices on every currency-exchange item in a PoE2 stash tab (any tab type), with the tab total. Hover a row to find its slots.",
+      "repo": "portlek/scalpel-stash-ninja",
+      "latestVersion": "0.1.0",
+      "sha256": "83d99e4cf492f4f8fa87ecc31e7e4963f16d6be07bd088156fa705cf43a794a3",
+      "scalpelMinVersion": ">=1.0.7",
+      "poeVersions": [
+        2
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/icon.svg?v=2",
+      "homepage": "https://github.com/portlek/scalpel-stash-ninja",
+      "screenshots": [
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-regular.v2.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-essence.v2.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-runes.v1.webp"
+      ]
     }
   ]
 }
