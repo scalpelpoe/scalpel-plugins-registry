@@ -246,8 +246,8 @@
       "author": "portlek",
       "description": "poe.ninja prices on every currency-exchange item in a PoE2 stash tab (any tab type), with the tab total. Hover a row to find its slots.",
       "repo": "portlek/scalpel-stash-ninja",
-      "latestVersion": "0.1.0",
-      "sha256": "83d99e4cf492f4f8fa87ecc31e7e4963f16d6be07bd088156fa705cf43a794a3",
+      "latestVersion": "0.1.1",
+      "sha256": "afebd1cd0fc0371532082393f1c621f501d03cba312093f7b99c9ebf2f28e515",
       "scalpelMinVersion": ">=1.0.7",
       "poeVersions": [
         2
