@@ -261,6 +261,25 @@
       "screenshots": [
         "https://raw.githubusercontent.com/portlek/scalpel-expedition/master/docs/example.v3.png"
       ]
+    },
+    {
+      "id": "scalpel-ritual-ninja",
+      "name": "Ritual Ninja",
+      "author": "portlek",
+      "description": "poe.ninja prices on every reward in the PoE2 Ritual window, uniques included, with a list by value of the ones to choose from and the deferred ones.",
+      "repo": "portlek/scalpel-ritual-ninja",
+      "latestVersion": "0.1.0",
+      "sha256": "8e3b87647f3dadb36924442ed89fc09ef18cd0c6aad9e2749a6fbb08b6fcbd91",
+      "scalpelMinVersion": ">=1.0.7",
+      "poeVersions": [
+        2
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-ritual-ninja/master/icon.svg",
+      "homepage": "https://github.com/portlek/scalpel-ritual-ninja",
+      "screenshots": [
+        "https://raw.githubusercontent.com/portlek/scalpel-ritual-ninja/master/docs/example.v1.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-ritual-ninja/master/docs/example-greyed-out.v1.webp"
+      ]
     }
   ]
 }
