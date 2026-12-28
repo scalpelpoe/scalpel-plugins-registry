@@ -228,10 +228,10 @@
       "id": "scalpel-stash-ninja",
       "name": "Stash Ninja",
       "author": "portlek",
-      "description": "poe.ninja prices on every currency-exchange item in a PoE2 stash tab (any tab type) and in the inventory, with a total for each. Hover a row to find its slots.",
+      "description": "poe.ninja prices on PoE2's stash tabs, inventory, Ritual window, Runeshape Combinations list and Currency Exchange (with the best flips), all with one hotkey. Replaces Ritual Ninja and Rune Price Checker.",
       "repo": "portlek/scalpel-stash-ninja",
-      "latestVersion": "0.1.8",
-      "sha256": "40fdd5000c05672a3e9aa28d92004b6fd47851204e4a2d2cd5afda7a7f4e497d",
+      "latestVersion": "0.2.0",
+      "sha256": "1b6a731f71f1cb849a6e47fc9040773c7eea7960d97aff43fc8e0f3464ba59e7",
       "scalpelMinVersion": ">=1.0.7",
       "poeVersions": [
         2
@@ -239,46 +239,10 @@
       "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/icon.svg?v=2",
       "homepage": "https://github.com/portlek/scalpel-stash-ninja",
       "screenshots": [
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-regular.v2.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-essence.v2.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-runes.v1.webp"
-      ]
-    },
-    {
-      "id": "scalpel-expedition",
-      "name": "Rune Price Checker",
-      "author": "portlek",
-      "description": "poe.ninja prices next to each reward on the Runeshape Combinations screen, in the currency of your choice.",
-      "repo": "portlek/scalpel-expedition",
-      "latestVersion": "0.1.4",
-      "sha256": "cd2f9fc6ec59810720671e43f80127548a027c8123fd24522245a01538f0797d",
-      "scalpelMinVersion": ">=1.0.7",
-      "poeVersions": [
-        2
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-expedition/master/icon.svg",
-      "homepage": "https://github.com/portlek/scalpel-expedition",
-      "screenshots": [
-        "https://raw.githubusercontent.com/portlek/scalpel-expedition/master/docs/example.v3.png"
-      ]
-    },
-    {
-      "id": "scalpel-ritual-ninja",
-      "name": "Ritual Ninja",
-      "author": "portlek",
-      "description": "poe.ninja prices on every reward in the PoE2 Ritual window, uniques included, with a list by value of the ones to choose from and the deferred ones.",
-      "repo": "portlek/scalpel-ritual-ninja",
-      "latestVersion": "0.1.0",
-      "sha256": "8e3b87647f3dadb36924442ed89fc09ef18cd0c6aad9e2749a6fbb08b6fcbd91",
-      "scalpelMinVersion": ">=1.0.7",
-      "poeVersions": [
-        2
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-ritual-ninja/master/icon.svg",
-      "homepage": "https://github.com/portlek/scalpel-ritual-ninja",
-      "screenshots": [
-        "https://raw.githubusercontent.com/portlek/scalpel-ritual-ninja/master/docs/example.v1.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-ritual-ninja/master/docs/example-greyed-out.v1.webp"
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-inventory.v2.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-ritual.v2.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-exchange.v2.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-runeshape.v1.webp"
       ]
     }
   ]
