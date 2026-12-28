@@ -230,18 +230,18 @@
       "author": "portlek",
       "description": "poe.ninja prices on PoE2's stash tabs, inventory, Ritual window, Runeshape Combinations list and Currency Exchange (with the best flips), all with one hotkey. Replaces Ritual Ninja and Rune Price Checker.",
       "repo": "portlek/scalpel-stash-ninja",
-      "latestVersion": "0.2.0",
-      "sha256": "1b6a731f71f1cb849a6e47fc9040773c7eea7960d97aff43fc8e0f3464ba59e7",
-      "scalpelMinVersion": ">=1.0.7",
+      "latestVersion": "0.2.1",
+      "sha256": "657f4d51bb5443dace71da39b50daf31d531486b5132130ab29b7914afa6f365",
+      "scalpelMinVersion": ">=1.1.0",
       "poeVersions": [
         2
       ],
       "iconUrl": "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/icon.svg?v=2",
       "homepage": "https://github.com/portlek/scalpel-stash-ninja",
       "screenshots": [
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-inventory.v2.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-ritual.v2.webp",
-        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-exchange.v2.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-inventory.v3.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-ritual.v3.webp",
+        "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-exchange.v3.webp",
         "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-runeshape.v1.webp"
       ]
     }
