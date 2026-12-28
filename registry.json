@@ -132,9 +132,9 @@
       "author": "scalpelpoe",
       "description": "A calculator. Like, to do math with. For currency exchange math. Or whatever else.",
       "repo": "scalpelpoe/scalpel-calculator",
-      "latestVersion": "1.0.0",
-      "sha256": "37a85f6bf1ef363ecb6d7305366d8a43d7f6535ae12ad1571512b91e901837c6",
-      "scalpelMinVersion": ">=1.0.3-rc1",
+      "latestVersion": "1.1.0",
+      "sha256": "12b5d6dd1a845791427a8d303e0a7cb87cad09f88534317b4d1e728677850cd2",
+      "scalpelMinVersion": ">=1.0.3-rc3",
       "poeVersions": [1, 2],
       "iconUrl": "https://raw.githubusercontent.com/scalpelpoe/scalpel-calculator/main/icon.png",
       "screenshots": [
