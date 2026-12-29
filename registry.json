@@ -244,6 +244,19 @@
         "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-exchange.v3.webp",
         "https://raw.githubusercontent.com/portlek/scalpel-stash-ninja/master/docs/example-runeshape.v1.webp"
       ]
+    },
+    {
+      "id": "scalpy",
+      "name": "Scalpy",
+      "author": "scalpelpoe",
+      "description": "The most useful advice.",
+      "repo": "scalpelpoe/scalpel-scalpy",
+      "latestVersion": "1.0.0",
+      "sha256": "d39e6e3dfb65ca0b20d6e81ea6d3e198db1b3f8e6a508711c960549b163fdb9e",
+      "scalpelMinVersion": ">=1.0.7-rc4",
+      "poeVersions": [1, 2],
+      "iconUrl": "https://raw.githubusercontent.com/scalpelpoe/scalpel-scalpy/main/icon.png",
+      "homepage": "https://github.com/scalpelpoe/scalpel-scalpy"
     }
   ]
 }
