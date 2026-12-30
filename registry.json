@@ -257,6 +257,19 @@
       "poeVersions": [1, 2],
       "iconUrl": "https://raw.githubusercontent.com/scalpelpoe/scalpel-scalpy/main/icon.png",
       "homepage": "https://github.com/scalpelpoe/scalpel-scalpy"
+    },
+    {
+      "id": "castle-war",
+      "name": "Castle War",
+      "author": "sengokudaikon",
+      "description": "Live map of the Conquerors of Wraeclast castle war: who holds what, which castles your army can siege, and alerts while you map.",
+      "repo": "sengokudaikon/scalpel-castle-war",
+      "latestVersion": "0.1.0",
+      "sha256": "33f30666b657517ab1c80612f81bd1036b62e7922face273aac070562ba41106",
+      "scalpelMinVersion": ">=1.1.0",
+      "poeVersions": [2],
+      "iconUrl": "https://raw.githubusercontent.com/sengokudaikon/scalpel-castle-war/main/icon.svg",
+      "homepage": "https://github.com/sengokudaikon/scalpel-castle-war"
     }
   ]
 }
