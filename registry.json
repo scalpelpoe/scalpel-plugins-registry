@@ -230,8 +230,8 @@
       "author": "portlek",
       "description": "poe.ninja prices on PoE2's stash tabs, inventory, Ritual window, Runeshape Combinations list and Currency Exchange (with the best flips), and the tiers of the Well of Souls, all with one hotkey. Replaces Ritual Ninja and Rune Price Checker.",
       "repo": "scalpelpoe/scalpel-stash-ninja",
-      "latestVersion": "0.2.3",
-      "sha256": "94f02ad730196204ef7f1a4d97dd27a0b1cb09e9c46a8efd75a9a86c5b35947f",
+      "latestVersion": "0.2.4",
+      "sha256": "317522295fdd887954e8ce7d1a2ee6093370de4d2368ee4823acac12f8e96b31",
       "scalpelMinVersion": ">=1.1.0",
       "poeVersions": [
         2
